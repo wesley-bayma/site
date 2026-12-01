@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Conversar · Wesley Bayma</title>
+  <meta name="description" content="Conte sobre o momento da sua marca e receba o próximo passo em até um dia útil.">
+  <meta property="og:title" content="Conversar · Wesley Bayma">
+  <meta property="og:description" content="Conte sobre o momento da sua marca e receba o próximo passo em até um dia útil.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/img/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#101F35">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-conversar">
+
+  <header class="nav">
+    <div class="nav__id">
+      <a href="index.html" class="nav__brand"><span class="roll"><span>Wesley Bayma</span></span></a>
+    </div>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="trabalho.html"><span class="roll"><span>O trabalho</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="processo.html"><span class="roll"><span>Processo</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="conversar.html" aria-current="page"><span class="roll"><span>Conversar</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+    <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <nav aria-label="Menu">
+      <a href="index.html">Início</a>
+      <a href="trabalho.html">O trabalho</a>
+      <a href="processo.html">Processo</a>
+      <a href="conversar.html" aria-current="page">Conversar</a>
+    </nav>
+    <p class="menu__foot">São Luís, MA · Online e presencial</p>
+  </div>
+
+  <main class="contact">
+    <div class="contact__top">
+      <h1 class="contact__title" data-reveal>
+        <span class="cl">Vamos</span>
+        <span class="cl">falar sobre</span>
+        <span class="cl">o momento</span>
+        <span class="cl">da sua marca.</span>
+      </h1>
+      <div class="contact__info" data-reveal>
+        <p>Atendo poucos clientes por vez, para acompanhar cada um de perto. Conte um pouco sobre o seu negócio aqui embaixo, e eu respondo no seu WhatsApp em até um dia útil com o próximo passo.</p>
+        <p class="lab">São Luís, MA · Atendimento online e presencial</p>
+      </div>
+    </div>
+
+    <nav class="contact__links" aria-label="Outros contatos" data-reveal>
+      <a href="https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20estrat%C3%A9gia%20da%20minha%20marca." target="_blank" rel="noopener">WhatsApp<span class="sr-only"> (abre em nova aba)</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="mailto:contatobayma@gmail.com">E-mail<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="https://instagram.com/wesley.bayma" target="_blank" rel="noopener">Instagram<span class="sr-only"> (abre em nova aba)</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+
+    <form class="form" id="form-conversar" method="post" novalidate aria-label="Formulário de contato">
+      <p class="form__top lab">Resposta em até 1 dia útil</p>
+
+      <div class="form__prog">
+        <div class="form__prog-row">
+          <div class="form__steps-nav" aria-label="Etapas do formulário">
+            <button type="button" class="step-btn is-active" data-step-jump="1" aria-current="step">01 · O negócio</button>
+            <button type="button" class="step-btn" data-step-jump="2">02 · Contato</button>
+            <button type="button" class="step-btn" data-step-jump="3">03 · Momento</button>
+          </div>
+          <p class="form__prog-meta"><span data-progress-count>00</span> / 09 preenchidos</p>
+        </div>
+        <div class="form__bar" aria-hidden="true"><span class="form__bar-fill"></span></div>
+      </div>
+
+      <div class="form__step is-active" data-step="1">
+        <div class="field" data-field="negocio">
+          <label for="f-negocio">01 · Qual é o seu negócio?</label>
+          <input id="f-negocio" name="negocio" type="text" autocomplete="organization" autocapitalize="words" enterkeyhint="next" required aria-describedby="e-negocio" placeholder="[Nome da clínica, consultório ou marca]">
+          <p class="err" id="e-negocio" hidden></p>
+        </div>
+
+        <fieldset class="field field--opts" data-field="area" role="radiogroup" aria-required="true" aria-describedby="e-area">
+          <legend>02 · Qual é a sua área?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="area" value="Clínica médica"><span class="opt__box" aria-hidden="true"></span><span>Clínica médica</span></label>
+            <label class="opt"><input type="radio" name="area" value="Clínica odontológica"><span class="opt__box" aria-hidden="true"></span><span>Clínica odontológica</span></label>
+            <label class="opt"><input type="radio" name="area" value="Estética"><span class="opt__box" aria-hidden="true"></span><span>Estética</span></label>
+            <label class="opt"><input type="radio" name="area" value="Outra área da saúde"><span class="opt__box" aria-hidden="true"></span><span>Outra área da saúde</span></label>
+            <label class="opt"><input type="radio" name="area" value="Marca de produto"><span class="opt__box" aria-hidden="true"></span><span>Marca de produto</span></label>
+            <label class="opt"><input type="radio" name="area" value="Outra"><span class="opt__box" aria-hidden="true"></span><span>Outra</span></label>
+          </div>
+          <p class="err" id="e-area" hidden></p>
+        </fieldset>
+
+        <div class="field" data-field="instagram">
+          <label for="f-insta">03 · Qual é o seu @ no Instagram?</label>
+          <input id="f-insta" name="instagram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required aria-describedby="e-instagram" placeholder="[@perfil]">
+          <p class="err" id="e-instagram" hidden></p>
+        </div>
+
+        <div class="form__nav">
+          <button type="button" class="form__next" data-step-next><span>Continuar</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+
+      <div class="form__step" data-step="2">
+        <div class="field" data-field="nome">
+          <label for="f-nome">04 · Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required aria-describedby="e-nome" placeholder="[Como você quer ser chamado]">
+          <p class="err" id="e-nome" hidden></p>
+        </div>
+
+        <div class="field" data-field="whatsapp">
+          <label for="f-whats">05 · WhatsApp</label>
+          <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" enterkeyhint="next" required aria-describedby="e-whatsapp" placeholder="[(00) 00000-0000]">
+          <p class="err" id="e-whatsapp" hidden></p>
+        </div>
+
+        <div class="field" data-field="email">
+          <label for="f-email">06 · E-mail</label>
+          <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="next" required aria-describedby="e-email" placeholder="[voce@email.com]">
+          <p class="err" id="e-email" hidden></p>
+        </div>
+
+        <div class="form__nav">
+          <button type="button" class="form__prev" data-step-prev>← Voltar</button>
+          <button type="button" class="form__next" data-step-next><span>Continuar</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+
+      <div class="form__step" data-step="3">
+        <fieldset class="field field--opts" data-field="anuncia" role="radiogroup" aria-required="true" aria-describedby="e-anuncia">
+          <legend>07 · Hoje, a sua marca anuncia?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="anuncia" value="Sim, com frequência"><span class="opt__box" aria-hidden="true"></span><span>Sim, com frequência</span></label>
+            <label class="opt"><input type="radio" name="anuncia" value="Às vezes"><span class="opt__box" aria-hidden="true"></span><span>Às vezes</span></label>
+            <label class="opt"><input type="radio" name="anuncia" value="Ainda não"><span class="opt__box" aria-hidden="true"></span><span>Ainda não</span></label>
+          </div>
+          <p class="err" id="e-anuncia" hidden></p>
+        </fieldset>
+
+        <fieldset class="field field--opts" data-field="conteudo" role="radiogroup" aria-required="true" aria-describedby="e-conteudo">
+          <legend>08 · Quem cuida do conteúdo hoje?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="conteudo" value="Eu mesmo"><span class="opt__box" aria-hidden="true"></span><span>Eu mesmo</span></label>
+            <label class="opt"><input type="radio" name="conteudo" value="Alguém da equipe"><span class="opt__box" aria-hidden="true"></span><span>Alguém da equipe</span></label>
+            <label class="opt"><input type="radio" name="conteudo" value="Uma agência ou freelancer"><span class="opt__box" aria-hidden="true"></span><span>Uma agência ou freelancer</span></label>
+            <label class="opt"><input type="radio" name="conteudo" value="Ninguém"><span class="opt__box" aria-hidden="true"></span><span>Ninguém</span></label>
+          </div>
+          <p class="err" id="e-conteudo" hidden></p>
+        </fieldset>
+
+        <div class="field" data-field="incomodo">
+          <label for="f-inc">09 · O que mais incomoda hoje na comunicação da sua marca?</label>
+          <textarea id="f-inc" name="incomodo" rows="2" required aria-describedby="e-incomodo" placeholder="[Escreva do seu jeito]"></textarea>
+          <p class="err" id="e-incomodo" hidden></p>
+        </div>
+
+        <div class="hp" aria-hidden="true"><label>Deixe em branco <input type="text" name="hp_ref" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="form__bottom">
+          <div class="form__bottom-actions">
+            <div>
+              <button type="button" class="form__prev" data-step-prev>← Voltar</button>
+              <p class="form__note">Todos os campos são obrigatórios.</p>
+            </div>
+            <button type="submit" class="form__submit"><span>Enviar</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__left">
+      <div class="foot__meta">
+        <p>Estratégia para profissionais e marcas de saúde e bem-estar.</p>
+        <p class="lab">São Luís, MA · Atendimento online e presencial</p>
+      </div>
+      <nav class="foot__links" aria-label="Contato">
+        <a href="https://instagram.com/wesley.bayma" target="_blank" rel="noopener"><span class="roll"><span>Instagram</span></span><span class="sr-only"> (abre em nova aba)</span></a>
+        <a href="https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20estrat%C3%A9gia%20da%20minha%20marca." target="_blank" rel="noopener"><span class="roll"><span>WhatsApp</span></span><span class="sr-only"> (abre em nova aba)</span></a>
+        <a href="mailto:contatobayma@gmail.com"><span class="roll"><span>E-mail</span></span></a>
+        <a href="index.html"><span class="roll"><span>Voltar ao início</span></span></a>
+      </nav>
+    </div>
+    <p class="foot__year" aria-label="Copyright 2026 Wesley Bayma">©2026</p>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+  </svg>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F3F0E8"/>
+  <rect x="0" y="0" width="24" height="630" fill="#164B60"/>
+  <line x1="88" y1="102" x2="744" y2="102" stroke="#101F35" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="88" y="82" fill="#101F35" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2">WESLEY BAYMA</text>
+
+  <text x="88" y="274" fill="#101F35" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-2.4">ESTRATÉGIA &amp;</text>
+  <text x="88" y="352" fill="#101F35" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-2.4">CRIATIVIDADE</text>
+  <text x="88" y="418" fill="#164B60" font-family="IBM Plex Mono, Inter, Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="1.6">ESTRATÉGIA PARA SAÚDE E BEM-ESTAR</text>
+  <text x="88" y="468" fill="#101F35" fill-opacity="0.85" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="400" font-size="22">Para ser lembrado pelo que você faz de melhor.</text>
+
+  <line x1="88" y1="524" x2="744" y2="524" stroke="#101F35" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="88" y="564" fill="#567580" font-family="IBM Plex Mono, Inter, Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="1.2">SÃO LUÍS, MA · ONLINE E PRESENCIAL</text>
+  <text x="744" y="564" text-anchor="end" fill="#101F35" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="1.2">©2026</text>
+
+  <rect x="792" y="54" width="356" height="522" fill="#E8E4DA" stroke="#101F35" stroke-opacity="0.16" stroke-width="2"/>
+</svg>
