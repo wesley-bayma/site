@@ -188,7 +188,7 @@
       requestAnimationFrame(() => { if (hoverEl) setState(hoverEl); });
     });
 
-    $$('.nav__brand, .nav__links a, .foot__links a, .contact__links a, .home__cta').forEach((el) => {
+    $$('.nav__brand, .foot__links a, .contact__links a, .home__cta').forEach((el) => {
       el.setAttribute('data-mag', '');
       el.addEventListener('pointermove', (e) => {
         const r = el.getBoundingClientRect();
