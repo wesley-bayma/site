@@ -3,6 +3,19 @@
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const trackWhatsApp = (url, text) => {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', 'clique_whatsapp', {
+      page_path: location.pathname,
+      link_text: (text || '').replace(/\(abre em nova aba\)/gi, '').replace(/\s+/g, ' ').trim(),
+      link_url: url || '',
+    });
+  };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href*="wa.me/"]');
+    if (!a) return;
+    trackWhatsApp(a.getAttribute('href'), a.textContent);
+  });
   const local = {
     get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* sem storage */ } },
@@ -153,7 +166,6 @@
         return h === 'sessao-de-clareza.html' ? 'Clareza' : 'Conversar';
       }],
       ['.filter-tab, .matrix__card', () => 'Ver'],
-      ['.home-who__card', () => 'Abrir'],
     ];
     let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, hoverEl = null;
     const setState = (t) => {
@@ -604,6 +616,7 @@
       const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waMsg)}`;
       submitBtn.setAttribute('aria-busy', 'true');
       submitBtn.setAttribute('aria-disabled', 'true');
+      trackWhatsApp(waUrl, 'Formulário Conversar');
       window.open(waUrl, '_blank', 'noopener');
       showDone(waUrl, waMsg);
     } catch (err) {
