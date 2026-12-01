@@ -160,11 +160,7 @@
       ['.form__submit', () => 'Enviar'],
       ['.form__next', () => 'Avançar'],
       ['.next--sec', () => 'Processo'],
-      ['.next', (el) => {
-        const h = el.getAttribute('href') || '';
-        if (h.startsWith('https://wa.me/')) return 'WhatsApp';
-        return h === 'sessao-de-clareza.html' ? 'Clareza' : 'Conversar';
-      }],
+      ['.next', (el) => ((el.getAttribute('href') || '').startsWith('https://wa.me/') ? 'WhatsApp' : 'Conversar')],
       ['.filter-tab, .matrix__card', () => 'Ver'],
     ];
     let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, hoverEl = null;

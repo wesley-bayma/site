@@ -1,6 +1,6 @@
 /* ==========================================================
    Wesley Bayma · Marketing, criatividade e IA
-   Início · O trabalho · Saúde · Processo · Conversar (+ Sessão de clareza / Obrigado)
+   Início · O trabalho · Saúde · Processo · Conversar (+ Obrigado)
    Inter 300/700 + IBM Plex Mono · #091322 · #101F35 · #164B60 · #567580 · #B7C7CE · #F3F0E8
    ========================================================== */
 
@@ -807,9 +807,12 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 .statement { margin-top: 22vh; }
 .statement p { max-width: 11em; font-size: var(--block); line-height: 1.02; padding-top: 0.14em; letter-spacing: -0.025em; text-transform: uppercase; font-feature-settings: "case" 1; text-wrap: balance; }
 .statement footer { margin-top: 24px; font-family: var(--mono); font-weight: 500; font-size: var(--small); letter-spacing: 0.04em; text-transform: uppercase; color: var(--slate); }
+.page-processo .statement { margin-top: clamp(56px, 9vh, 96px); }
+.page-processo .next { margin-top: clamp(48px, 7vh, 80px); }
+.page-processo .foot { margin-top: clamp(56px, 9vh, 92px); }
 
 /* ==========================================================
-   SESSÃO DE CLAREZA
+   BLOCOS EDITORIAIS (SAÚDE E BEM-ESTAR)
    ========================================================== */
 .clareza { padding: 0 var(--m); }
 .clareza__hero {
@@ -893,11 +896,11 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
    SAÚDE E BEM-ESTAR
    ========================================================== */
 .saude__callout {
-  padding: 32px 28px;
+  padding: 24px 26px;
   background: rgba(183, 199, 206, 0.24);
   border-left: 4px solid var(--teal);
   display: grid;
-  gap: 16px;
+  gap: 12px;
 }
 .saude__title {
   font-size: var(--lead);
@@ -915,22 +918,6 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   max-width: 40em;
   color: rgba(16, 31, 53, 0.9);
 }
-.saude__split {
-  display: grid;
-  grid-template-columns: minmax(0, 16em) 1fr;
-  gap: 16px var(--m);
-  align-items: baseline;
-  padding: 28px 0;
-  border-top: var(--rule) solid currentColor;
-  border-bottom: var(--rule) solid currentColor;
-}
-.saude__split .lab { color: var(--slate); }
-.saude__split-text {
-  font-weight: 300;
-  font-size: clamp(17px, 1.45vw, 22px);
-  line-height: 1.48;
-  max-width: 38em;
-}
 
 .pacote {
   border-top: var(--rule) solid currentColor;
@@ -938,8 +925,8 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 }
 .pacote__head {
   display: grid;
-  gap: 16px;
-  padding: 32px 0;
+  gap: 12px;
+  padding: 22px 0;
   border-bottom: 1px solid var(--mist);
 }
 .pacote__tag { color: var(--teal); }
@@ -959,14 +946,14 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   color: rgba(16, 31, 53, 0.9);
 }
 .pacote__body {
-  padding: 28px 0;
+  padding: 20px 0;
   border-bottom: 1px solid var(--mist);
 }
-.pacote__sub { margin-bottom: 18px; color: var(--slate); }
+.pacote__sub { margin-bottom: 14px; color: var(--slate); }
 .pacote__list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px var(--m);
+  gap: 12px var(--m);
 }
 .pacote__item {
   display: grid;
@@ -992,10 +979,10 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 .pacote__box {
   display: grid;
   gap: 8px;
-  padding: 24px 24px 24px 0;
+  padding: 18px 20px 18px 0;
 }
 .pacote__box + .pacote__box {
-  padding: 24px 0 24px 28px;
+  padding: 18px 0 18px 22px;
   border-left: 1px solid var(--mist);
 }
 .pacote__box .lab { color: var(--teal); }
@@ -1008,7 +995,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 .pacote__close {
   display: grid;
   gap: 8px;
-  padding: 24px 26px;
+  padding: 18px 22px;
   background: rgba(183, 199, 206, 0.24);
   border-left: 4px solid var(--teal);
 }
@@ -1019,6 +1006,16 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   line-height: 1.44;
   max-width: 42em;
 }
+.saude .clareza__hero { padding: 56px 0 28px; gap: 18px; }
+.saude .clareza__block,
+.saude .extras--top,
+.saude .next-stack { margin-top: clamp(48px, 7vh, 76px); }
+.saude .clareza__label { margin-bottom: 16px; }
+.saude .clareza__card { padding: 20px 22px; gap: 10px; }
+.saude .extras__head { padding: 20px 24px; }
+.saude .extra { padding: 20px 24px; gap: 8px; }
+.saude .next-lead { margin-bottom: 16px; }
+.page-saude .foot { margin-top: clamp(56px, 9vh, 92px); }
 
 /* ==========================================================
    CONVERSAR (formulário em 3 etapas com progresso)
@@ -1319,17 +1316,14 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 .page-home .cursor__dot,
 .page-trabalho .cursor__dot,
 .page-saude .cursor__dot,
-.page-sessao .cursor__dot,
 .page-processo .cursor__dot { background: #E3D1B3; color: var(--paper); }
 .page-home .cursor.has-label,
 .page-trabalho .cursor.has-label,
 .page-saude .cursor.has-label,
-.page-sessao .cursor.has-label,
 .page-processo .cursor.has-label { mix-blend-mode: normal; }
 .page-home .cursor.has-label .cursor__dot,
 .page-trabalho .cursor.has-label .cursor__dot,
 .page-saude .cursor.has-label .cursor__dot,
-.page-sessao .cursor.has-label .cursor__dot,
 .page-processo .cursor.has-label .cursor__dot { background: var(--teal); color: var(--paper); }
 
 /* Páginas azul-marinho (#101F35): cursor sólido off-white com aro sutil em névoa nos links */
@@ -1408,15 +1402,6 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
     padding: calc(var(--navh) + 24px) var(--m) 32px;
     overflow: visible;
   }
-  .saude__callout { padding: 22px 18px; }
-  .saude__split { grid-template-columns: 1fr; padding: 22px 0; }
-  .pacote__head { padding: 24px 0; }
-  .pacote__body { padding: 22px 0; }
-  .pacote__list { grid-template-columns: 1fr; gap: 14px; }
-  .pacote__meta { grid-template-columns: 1fr; }
-  .pacote__box { padding: 18px 0; }
-  .pacote__box + .pacote__box { padding: 18px 0; border-left: 0; border-top: 1px solid var(--mist); }
-  .pacote__close { padding: 18px; }
   .next--long { font-size: clamp(17px, 5vw, 24px); padding: 16px 0; }
   .home__copy { padding-right: 0; gap: 16px; transform: none; }
   .home__title { font-size: clamp(32px, 9.2vw, 46px); max-width: none; }
@@ -1501,6 +1486,27 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 
   .foot { flex-direction: column; align-items: flex-start; margin-top: 14vh; }
   .foot__left { padding-bottom: 0; }
+
+  .saude .clareza__hero { padding: 32px 0 16px; gap: 14px; }
+  .saude .clareza__block,
+  .saude .extras--top,
+  .saude .next-stack { margin-top: 40px; }
+  .saude .clareza__card { padding: 16px 0; }
+  .saude__callout { padding: 18px 16px; gap: 10px; }
+  .pacote__head { padding: 18px 0; }
+  .pacote__body { padding: 16px 0; }
+  .pacote__list { grid-template-columns: 1fr; gap: 12px; }
+  .pacote__meta { grid-template-columns: 1fr; }
+  .pacote__box,
+  .pacote__box + .pacote__box { padding: 14px 0; }
+  .pacote__box + .pacote__box { border-left: 0; border-top: 1px solid var(--mist); }
+  .pacote__close { padding: 16px; }
+  .saude .extras__head,
+  .saude .extra { padding: 16px; }
+  .page-saude .foot,
+  .page-processo .foot { margin-top: 48px; }
+  .page-processo .statement,
+  .page-processo .next { margin-top: 40px; }
 }
 
 @media (min-width: 900px) and (max-height: 680px) {
