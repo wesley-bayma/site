@@ -200,6 +200,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   color: rgba(16, 31, 53, 0.86);
   max-width: 36em;
 }
+.br-mob { display: none; }
 .home__actions {
   display: flex;
   flex-wrap: wrap;
@@ -728,7 +729,8 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   font-feature-settings: "case" 1;
 }
 .cl { display: block; padding-top: 0.04em; }
-.contact__info { display: grid; gap: 20px; font-weight: 300; line-height: 1.24; }
+.contact__info { display: grid; gap: 22px; }
+.contact__lead { display: grid; gap: 14px; font-weight: 300; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.46; }
 .contact__info .lab { color: var(--mist); }
 .contact__links { display: flex; flex-direction: column; margin-top: 14vh; }
 .contact__links a {
@@ -911,7 +913,14 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   overflow: hidden;
 }
 .foot__left { display: grid; gap: 22px; padding-bottom: var(--m); }
-.foot__meta { display: grid; gap: 6px; font-weight: 300; font-size: clamp(15px, 1.3vw, 18px); line-height: 1.3; }
+.foot__meta { display: grid; gap: 8px; max-width: 30em; }
+.foot__meta > p:first-child {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(18px, 1.55vw, 23px);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
 .foot__meta .lab { color: var(--slate); }
 .page-conversar .foot__meta .lab,
 .page-obrigado .foot__meta .lab { color: var(--mist); }
@@ -946,7 +955,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   margin-top: auto;
   padding-top: 10vh;
 }
-.thanks__msg { display: grid; gap: 16px; max-width: 28em; font-weight: 300; line-height: 1.24; }
+.thanks__msg { display: grid; gap: 16px; max-width: 28em; font-weight: 300; line-height: 1.44; }
 .thanks__lead { font-size: var(--nav); font-weight: 700; line-height: 1.04; }
 .thanks__links { margin-top: 0; }
 .thanks__links .lab { padding-bottom: 10px; border-bottom: var(--rule) solid currentColor; color: var(--mist); }
@@ -1083,7 +1092,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   .home__copy { padding-right: 0; gap: 16px; transform: none; }
   .home__title { font-size: clamp(32px, 9.2vw, 46px); max-width: none; }
   .home__lead { font-size: 16px; }
-  .br-desk { display: none; }
+  .br-mob { display: inline; }
   .home__actions { gap: 12px 18px; }
   .home__cta { font-size: 12px; }
   .home__cta--accent { padding: 11px 16px; }
