@@ -743,7 +743,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
 .contact__links .ico { transform: rotate(-45deg); }
 .contact__links a:hover .ico { transform: translate(4px, -4px) rotate(-45deg); }
 
-.form { margin-top: 18vh; }
+.form { margin-top: 10vh; }
 .form__top { margin-bottom: 18px; color: var(--mist); }
 
 .form__prog { margin-bottom: 44px; padding-bottom: 18px; }
@@ -1151,7 +1151,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   .contact__links { margin-top: 8vh; }
   .thanks { padding-top: 5vh; min-height: 0; }
   .thanks__row { grid-template-columns: 1fr; padding-top: 8vh; }
-  .form { margin-top: 12vh; }
+  .form { margin-top: 7vh; }
   .form__steps-nav { gap: 8px 14px; }
   .opts { flex-direction: column; gap: 10px; }
   .opt { font-size: 18px; }
