@@ -345,10 +345,19 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   font-family: var(--mono); font-weight: 500;
   font-size: var(--small); letter-spacing: 0.04em; text-transform: uppercase; font-feature-settings: "case" 1;
 }
-.about__cols { grid-column: 7 / -1; grid-row: 3; display: grid; grid-template-columns: 1fr 1fr; gap: var(--m); }
-.about__col { padding-top: 12px; border-top: var(--rule) solid currentColor; }
-.about__col .lab { display: flex; gap: 0.6em; margin-bottom: 18px; color: var(--slate); }
-.about__col p { font-weight: 300; line-height: 1.24; }
+.about__cols { grid-column: 7 / -1; grid-row: 3; display: grid; grid-template-columns: 1fr 1fr; gap: var(--m); align-items: start; }
+.about__col { padding-top: 14px; border-top: var(--rule) solid currentColor; }
+.about__col .lab { display: flex; gap: 0.6em; margin-bottom: 16px; color: var(--slate); }
+.about__col p { font-weight: 300; font-size: clamp(16px, 1.22vw, 19px); line-height: 1.44; }
+.about__col p + p { margin-top: 14px; }
+.about__items { display: grid; gap: 12px; }
+.about__items li {
+  padding-left: 12px;
+  border-left: 2px solid var(--mist);
+  font-weight: 300;
+  font-size: clamp(16px, 1.22vw, 19px);
+  line-height: 1.42;
+}
 
 /* ==========================================================
    OS 3 FILTROS DO ANÚNCIO (O trabalho)
@@ -509,7 +518,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   gap: 14px var(--m);
   padding: 8px 0 32px;
   font-weight: 300;
-  line-height: 1.24;
+  line-height: 1.42;
 }
 .row__c > p, .tags { grid-column: 2; max-width: 28em; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -606,7 +615,8 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   padding: 6vh 0 3vh;
 }
 .works__title { font-size: var(--nav); text-transform: uppercase; font-feature-settings: "case" 1; }
-.works__head p { max-width: 28em; font-weight: 300; line-height: 1.24; }
+.works__intro { display: grid; gap: 14px; max-width: 34em; }
+.works__intro p { font-weight: 300; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.46; }
 .works__list { border-top: var(--rule) solid currentColor; }
 .work { border-bottom: var(--rule) solid currentColor; }
 .work__head {
@@ -634,7 +644,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   gap: 14px var(--m);
   padding: 20px 0 40px;
   font-weight: 300;
-  line-height: 1.24;
+  line-height: 1.42;
 }
 .work__meta { font-family: var(--mono); font-weight: 500; font-size: var(--small); letter-spacing: 0.04em; text-transform: uppercase; font-feature-settings: "case" 1; color: var(--slate); }
 .work__text { max-width: 28em; }
@@ -1088,7 +1098,8 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-1.5e
   .about__title { font-size: calc((100vw - 2 * var(--m)) / 9.6); }
   .about__media { min-height: 0; aspect-ratio: 4 / 5; margin-top: 6vh; }
   .about__media figcaption { flex-wrap: wrap; gap: 6px 12px; font-size: 11px; padding: 24px 14px 12px; }
-  .about__cols { grid-template-columns: 1fr; gap: 40px; margin-top: 6vh; }
+  .about__cols { grid-template-columns: 1fr; gap: 36px; margin-top: 6vh; }
+  .about__col p, .about__items li { font-size: 16px; line-height: 1.46; }
 
   .filters, .about__list, .hypotheses { margin-top: 14vh; }
   .filters__tabs { grid-template-columns: 1fr; }
