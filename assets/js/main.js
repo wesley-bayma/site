@@ -153,6 +153,7 @@
         return h === 'sessao-de-clareza.html' ? 'Clareza' : 'Conversar';
       }],
       ['.filter-tab, .matrix__card', () => 'Ver'],
+      ['.home-who__card', () => 'Abrir'],
     ];
     let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, hoverEl = null;
     const setState = (t) => {
