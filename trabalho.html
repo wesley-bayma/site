@@ -29,6 +29,7 @@
     </div>
     <nav class="nav__links" aria-label="Principal">
       <a href="trabalho.html" aria-current="page"><span class="roll"><span>O trabalho</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="sessao-de-clareza.html"><span class="roll"><span>Sessão de clareza</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="processo.html"><span class="roll"><span>Processo</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="conversar.html"><span class="roll"><span>Conversar</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
@@ -39,6 +40,7 @@
     <nav aria-label="Menu">
       <a href="/">Início</a>
       <a href="trabalho.html" aria-current="page">O trabalho</a>
+      <a href="sessao-de-clareza.html">Sessão de clareza</a>
       <a href="processo.html">Processo</a>
       <a href="conversar.html">Conversar</a>
     </nav>
@@ -106,7 +108,7 @@
             <span class="row__t">Consultoria</span><span class="row__n">(01/03)</span><span class="row__plus" aria-hidden="true"></span>
           </button>
           <div class="row__body" id="e1"><div class="row__in"><div class="row__c">
-            <p><b>Você produz. Eu oriento.</b> Eu defino a estratégia e acompanho de perto. Você ou a sua equipe gravam, editam e publicam, com o meu retorno sobre cada etapa.</p>
+            <div class="row__stack"><p class="row__lead">Você produz. Eu oriento.</p><p>Eu defino a estratégia e acompanho de perto. Você ou a sua equipe gravam, editam e publicam, com o meu retorno sobre cada etapa.</p></div>
           </div></div></div>
         </li>
         <li class="row">
@@ -114,7 +116,7 @@
             <span class="row__t">Híbrido</span><span class="row__n">(02/03)</span><span class="row__plus" aria-hidden="true"></span>
           </button>
           <div class="row__body" id="e2"><div class="row__in"><div class="row__c">
-            <p><b>Você grava. Eu cuido do resto do conteúdo.</b> Estratégia, roteiros com a sua voz e edição dos vídeos ficam comigo. Você grava seguindo o roteiro, no seu ritmo, e recebe tudo pronto para publicar.</p>
+            <div class="row__stack"><p class="row__lead">Você grava. Eu cuido do resto do conteúdo.</p><p>Estratégia, roteiros com a sua voz e edição dos vídeos ficam comigo. Você grava seguindo o roteiro, no seu ritmo, e recebe tudo pronto para publicar.</p></div>
           </div></div></div>
         </li>
         <li class="row">
@@ -122,10 +124,50 @@
             <span class="row__t">Implementação</span><span class="row__n">(03/03)</span><span class="row__plus" aria-hidden="true"></span>
           </button>
           <div class="row__body" id="e3"><div class="row__in"><div class="row__c">
-            <p><b>Você aparece. Eu cuido do resto.</b> Estratégia, roteiros, uma diária de gravação por mês, edição, carrosséis e gestão dos anúncios. É o formato mais completo, com poucas vagas abertas por vez.</p>
+            <div class="row__stack"><p class="row__lead">Você aparece. Eu cuido do resto.</p><p>Estratégia, roteiros, uma diária de gravação por mês, edição, carrosséis e gestão dos anúncios. É o formato mais completo, com poucas vagas abertas por vez.</p></div>
           </div></div></div>
         </li>
       </ol>
+    </section>
+
+    <section class="avulsos" aria-labelledby="avulsos-title" data-reveal>
+      <div class="avulsos__head">
+        <p class="lab">Serviços avulsos</p>
+        <h2 class="avulsos__title" id="avulsos-title">Para resolver uma frente específica, sem contrato.</h2>
+      </div>
+      <ul class="avulsos__grid">
+        <li class="avulso">
+          <span class="avulso__idx">01</span>
+          <h3 class="avulso__title">Perfil pronto</h3>
+          <p>Bio, destaques, três posts fixados e uma linha editorial para os próximos 30 dias.</p>
+        </li>
+        <li class="avulso">
+          <span class="avulso__idx">02</span>
+          <h3 class="avulso__title">Atendimento que agenda</h3>
+          <p>Roteiro do WhatsApp, respostas rápidas, como responder quando perguntam o preço e uma hora de treinamento com a recepção.</p>
+        </li>
+        <li class="avulso">
+          <span class="avulso__idx">03</span>
+          <h3 class="avulso__title">Página da clínica</h3>
+          <p>Site de uma página com botão para o WhatsApp e o Perfil da Empresa no Google configurado.</p>
+        </li>
+        <li class="avulso">
+          <span class="avulso__idx">04</span>
+          <h3 class="avulso__title">Diária de conteúdo</h3>
+          <p>Roteiros, um dia de gravação e 8 a 12 vídeos editados. Um mês de conteúdo resolvido.</p>
+        </li>
+        <li class="avulso">
+          <span class="avulso__idx">05</span>
+          <h3 class="avulso__title">Aula para a equipe</h3>
+          <p>Treinamento em grupo sobre gravação com celular ou atendimento pelo WhatsApp.</p>
+        </li>
+        <li class="avulso">
+          <span class="avulso__idx">06</span>
+          <h3 class="avulso__title">Assistente de IA</h3>
+          <p>Ferramenta sob medida para o que a recepção repete toda semana. Orçado por projeto.</p>
+        </li>
+      </ul>
+      <p class="avulsos__foot lab">Os avulsos também começam por uma conversa.</p>
     </section>
 
     <section class="filters" aria-labelledby="filters-title" data-reveal>
@@ -272,9 +314,9 @@
     </section>
 
     <div class="next-stack">
-      <p class="next-lead" data-reveal>Tudo começa com uma conversa sobre o momento da sua marca.</p>
+      <p class="next-lead" data-reveal>Tudo começa com uma sessão de clareza sobre o momento da sua marca.</p>
       <a href="processo.html" class="next next--sec" data-reveal><span>Ver o processo, etapa por etapa</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a href="conversar.html" class="next" data-reveal><span>Quero conversar</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="sessao-de-clareza.html" class="next" data-reveal><span>Agendar sessão de clareza</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </main>
 

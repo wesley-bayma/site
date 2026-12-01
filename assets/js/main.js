@@ -147,7 +147,11 @@
       ['.form__submit', () => 'Enviar'],
       ['.form__next', () => 'Avançar'],
       ['.next--sec', () => 'Processo'],
-      ['.next', () => 'Conversar'],
+      ['.next', (el) => {
+        const h = el.getAttribute('href') || '';
+        if (h.startsWith('https://wa.me/')) return 'WhatsApp';
+        return h === 'sessao-de-clareza.html' ? 'Clareza' : 'Conversar';
+      }],
       ['.filter-tab, .matrix__card', () => 'Ver'],
     ];
     let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, hoverEl = null;
@@ -292,7 +296,7 @@
     required: 'Falta preencher este campo.',
     email: 'Confira o e-mail. Parece faltar alguma coisa.',
     phone: 'Confira o número, com DDD.',
-    general: 'Todos os campos são obrigatórios.',
+    general: 'Faltam campos obrigatórios. Só a última pergunta é opcional.',
     fail: 'Algo deu errado no envio. Tente de novo ou me chame direto no WhatsApp.',
   };
 
@@ -331,6 +335,7 @@
 
   function check(field, full) {
     const name = field.dataset.field;
+    if (name === 'incomodo') return '';
     const v = valueOf(field);
     if (!v) return MSG.required;
     if (!full) return '';
@@ -548,8 +553,10 @@
       `E-mail: ${p.email}`,
       `Hoje a marca anuncia: ${p.anuncia}`,
       `Quem cuida do conteúdo hoje: ${p.conteudo}`,
-      `O que mais incomoda na comunicação: ${p.incomodo}`,
     ];
+    if (p.incomodo && p.incomodo.trim()) {
+      lines.push(`O que mais incomoda na comunicação: ${p.incomodo.trim()}`);
+    }
     return lines.join('\n');
   }
 
