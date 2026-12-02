@@ -331,6 +331,9 @@
       if (!seg[0] || /^(p|reel|reels|tv|explore|stories|accounts|direct)$/i.test(seg[0])) return t;
       return `@${seg[0]}`;
     }
+    if (/^(https?:\/\/|www\.)/i.test(t) || (!t.startsWith('@') && /\.(com|com\.br|net|org|br|io|co|digital|site|online|store|shop|app|dev|me|art|studio|agency|clinic|med\.br|adv\.br|arq\.br|eng\.br|odo\.br|vet\.br)(\/|$)/i.test(t))) {
+      return t;
+    }
     const handle = t.replace(/^@+/, '').replace(/\s+/g, '');
     return handle ? `@${handle}` : '';
   };
@@ -556,15 +559,15 @@
       '',
       `Negócio: ${p.negocio}`,
       `Área: ${p.area}`,
-      `Instagram: ${p.instagram}`,
+      `Site ou Instagram: ${p.instagram}`,
       `Nome: ${p.nome}`,
       `WhatsApp: ${p.whatsapp}`,
       `E-mail: ${p.email}`,
       `Hoje a marca anuncia: ${p.anuncia}`,
-      `Quem cuida do conteúdo hoje: ${p.conteudo}`,
+      `Quem cuida do marketing hoje: ${p.marketing}`,
     ];
     if (p.incomodo && p.incomodo.trim()) {
-      lines.push(`O que mais incomoda na comunicação: ${p.incomodo.trim()}`);
+      lines.push(`O que mais incomoda no marketing do negócio: ${p.incomodo.trim()}`);
     }
     return lines.join('\n');
   }

@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Conversar · Wesley Bayma</title>
-  <meta name="description" content="Conte sobre o momento da sua marca e receba o próximo passo em até uma hora.">
+  <meta name="description" content="Me conta onde o seu negócio está. Eu leio cada resposta e retorno no seu WhatsApp em até um dia útil.">
   <meta property="og:title" content="Conversar · Wesley Bayma">
-  <meta property="og:description" content="Conte sobre o momento da sua marca e receba o próximo passo em até uma hora.">
+  <meta property="og:description" content="Me conta onde o seu negócio está. Eu leio cada resposta e retorno no seu WhatsApp em até um dia útil.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://bayma.digital/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -40,30 +40,27 @@
       <a href="/">Início</a>
       <a href="trabalho.html">O trabalho</a>
       <a href="processo.html">Processo</a>
-      <a href="saude.html">Clínicas e saúde</a>
       <a href="conversar.html" aria-current="page">Conversar</a>
     </nav>
-    <p class="menu__foot">São Luís, MA · Online e presencial</p>
   </div>
 
   <main class="contact">
     <div class="contact__top">
       <h1 class="contact__title" data-reveal>
-        <span class="cl">Vamos</span>
-        <span class="cl">falar sobre</span>
-        <span class="cl">o momento</span>
-        <span class="cl">da sua marca.</span>
+        <span class="cl">Me conta onde</span>
+        <span class="cl">o seu negócio está.</span>
+        <span class="cl">Eu digo para onde</span>
+        <span class="cl">ele pode ir.</span>
       </h1>
       <div class="contact__info" data-reveal>
         <div class="contact__lead">
-          <p>Tudo começa com uma conversa direta.</p>
-          <p>Conte um pouco sobre o seu negócio, e eu respondo pelo WhatsApp em até uma hora com o próximo passo.</p>
+          <p>Responda às perguntas aqui embaixo. Eu leio uma por uma e respondo no seu WhatsApp em até um dia útil, com o próximo passo.</p>
         </div>
       </div>
     </div>
 
     <form class="form" id="form-conversar" method="post" novalidate aria-label="Formulário de contato">
-      <p class="form__top lab">Resposta em até 1 hora</p>
+      <p class="form__top lab">Resposta em até 1 dia útil</p>
 
       <div class="form__prog">
         <div class="form__prog-row">
@@ -80,26 +77,26 @@
       <div class="form__step is-active" data-step="1">
         <div class="field" data-field="negocio">
           <label for="f-negocio">01 · Qual é o seu negócio?</label>
-          <input id="f-negocio" name="negocio" type="text" autocomplete="organization" autocapitalize="words" enterkeyhint="next" required aria-describedby="e-negocio" placeholder="[Nome da empresa, consultório ou marca]">
+          <input id="f-negocio" name="negocio" type="text" autocomplete="organization" autocapitalize="words" enterkeyhint="next" required aria-describedby="e-negocio" placeholder="[Nome da empresa ou marca]">
           <p class="err" id="e-negocio" hidden></p>
         </div>
 
         <fieldset class="field field--opts" data-field="area" role="radiogroup" aria-required="true" aria-describedby="e-area">
           <legend>02 · Qual é a sua área?</legend>
           <div class="opts">
-            <label class="opt"><input type="radio" name="area" value="Empresa ou negócio local"><span class="opt__box" aria-hidden="true"></span><span>Empresa ou negócio local</span></label>
-            <label class="opt"><input type="radio" name="area" value="Profissional autônomo ou consultoria"><span class="opt__box" aria-hidden="true"></span><span>Profissional autônomo ou consultoria</span></label>
-            <label class="opt"><input type="radio" name="area" value="Clínica médica, odontológica ou estética"><span class="opt__box" aria-hidden="true"></span><span>Clínica médica, odontológica ou estética</span></label>
-            <label class="opt"><input type="radio" name="area" value="Outra área da saúde e bem-estar"><span class="opt__box" aria-hidden="true"></span><span>Outra área da saúde e bem-estar</span></label>
-            <label class="opt"><input type="radio" name="area" value="Marca de produto"><span class="opt__box" aria-hidden="true"></span><span>Marca de produto</span></label>
+            <label class="opt"><input type="radio" name="area" value="Comércio"><span class="opt__box" aria-hidden="true"></span><span>Comércio</span></label>
+            <label class="opt"><input type="radio" name="area" value="Serviços"><span class="opt__box" aria-hidden="true"></span><span>Serviços</span></label>
+            <label class="opt"><input type="radio" name="area" value="Alimentação"><span class="opt__box" aria-hidden="true"></span><span>Alimentação</span></label>
+            <label class="opt"><input type="radio" name="area" value="Saúde"><span class="opt__box" aria-hidden="true"></span><span>Saúde</span></label>
+            <label class="opt"><input type="radio" name="area" value="Hospedagem"><span class="opt__box" aria-hidden="true"></span><span>Hospedagem</span></label>
             <label class="opt"><input type="radio" name="area" value="Outra"><span class="opt__box" aria-hidden="true"></span><span>Outra</span></label>
           </div>
           <p class="err" id="e-area" hidden></p>
         </fieldset>
 
         <div class="field" data-field="instagram">
-          <label for="f-insta">03 · Qual é o seu @ no Instagram?</label>
-          <input id="f-insta" name="instagram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required aria-describedby="e-instagram" placeholder="[@perfil]">
+          <label for="f-insta">03 · Qual é o site ou Instagram do seu negócio?</label>
+          <input id="f-insta" name="instagram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required aria-describedby="e-instagram" placeholder="[site.com.br ou @perfil]">
           <p class="err" id="e-instagram" hidden></p>
         </div>
 
@@ -144,19 +141,19 @@
           <p class="err" id="e-anuncia" hidden></p>
         </fieldset>
 
-        <fieldset class="field field--opts" data-field="conteudo" role="radiogroup" aria-required="true" aria-describedby="e-conteudo">
-          <legend>08 · Quem cuida do conteúdo hoje?</legend>
+        <fieldset class="field field--opts" data-field="marketing" role="radiogroup" aria-required="true" aria-describedby="e-marketing">
+          <legend>08 · Quem cuida do marketing hoje?</legend>
           <div class="opts">
-            <label class="opt"><input type="radio" name="conteudo" value="Eu mesmo"><span class="opt__box" aria-hidden="true"></span><span>Eu mesmo</span></label>
-            <label class="opt"><input type="radio" name="conteudo" value="Alguém da equipe"><span class="opt__box" aria-hidden="true"></span><span>Alguém da equipe</span></label>
-            <label class="opt"><input type="radio" name="conteudo" value="Uma agência ou freelancer"><span class="opt__box" aria-hidden="true"></span><span>Uma agência ou freelancer</span></label>
-            <label class="opt"><input type="radio" name="conteudo" value="Ninguém"><span class="opt__box" aria-hidden="true"></span><span>Ninguém</span></label>
+            <label class="opt"><input type="radio" name="marketing" value="Eu mesmo"><span class="opt__box" aria-hidden="true"></span><span>Eu mesmo</span></label>
+            <label class="opt"><input type="radio" name="marketing" value="Alguém da equipe"><span class="opt__box" aria-hidden="true"></span><span>Alguém da equipe</span></label>
+            <label class="opt"><input type="radio" name="marketing" value="Uma agência ou freelancer"><span class="opt__box" aria-hidden="true"></span><span>Uma agência ou freelancer</span></label>
+            <label class="opt"><input type="radio" name="marketing" value="Ninguém"><span class="opt__box" aria-hidden="true"></span><span>Ninguém</span></label>
           </div>
-          <p class="err" id="e-conteudo" hidden></p>
+          <p class="err" id="e-marketing" hidden></p>
         </fieldset>
 
         <div class="field" data-field="incomodo">
-          <label for="f-inc">09 · O que mais incomoda hoje na comunicação da sua marca? <span class="field__opt">(opcional)</span></label>
+          <label for="f-inc">09 · O que mais incomoda hoje no marketing do seu negócio? <span class="field__opt">(opcional)</span></label>
           <textarea id="f-inc" name="incomodo" rows="2" aria-describedby="e-incomodo" placeholder="[Escreva do seu jeito]"></textarea>
           <p class="err" id="e-incomodo" hidden></p>
         </div>
@@ -180,12 +177,11 @@
   <footer class="foot">
     <div class="foot__left">
       <div class="foot__meta">
-        <p>Wesley Bayma · Marketing, criatividade e IA</p>
-        <p class="lab">São Luís, MA · Atendimento online e presencial</p>
+        <p>Estratégia, criatividade e IA para negócios que querem ser escolhidos.</p>
       </div>
       <nav class="foot__links" aria-label="Contato">
         <a href="https://instagram.com/wesley.bayma" target="_blank" rel="noopener"><span class="roll"><span>Instagram</span></span><span class="sr-only"> (abre em nova aba)</span></a>
-        <a href="https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20estrat%C3%A9gia%20da%20minha%20marca." target="_blank" rel="noopener"><span class="roll"><span>WhatsApp</span></span><span class="sr-only"> (abre em nova aba)</span></a>
+        <a href="https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><span class="roll"><span>WhatsApp</span></span><span class="sr-only"> (abre em nova aba)</span></a>
         <a href="mailto:contatobayma@gmail.com"><span class="roll"><span>E-mail</span></span></a>
         <a href="/"><span class="roll"><span>Voltar ao início</span></span></a>
       </nav>
