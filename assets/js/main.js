@@ -555,7 +555,7 @@
 
   function buildWhatsAppMessage(p) {
     const lines = [
-      'Olá, Wesley. Vim pelo site e preenchi os dados da minha marca:',
+      'Olá, Wesley. Vim pelo site e preenchi os dados do meu negócio:',
       '',
       `Negócio: ${p.negocio}`,
       `Área: ${p.area}`,
@@ -563,7 +563,7 @@
       `Nome: ${p.nome}`,
       `WhatsApp: ${p.whatsapp}`,
       `E-mail: ${p.email}`,
-      `Hoje a marca anuncia: ${p.anuncia}`,
+      `Hoje o negócio anuncia: ${p.anuncia}`,
       `Quem cuida do marketing hoje: ${p.marketing}`,
     ];
     if (p.incomodo && p.incomodo.trim()) {
