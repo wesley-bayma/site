@@ -258,6 +258,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
 }
 .br-mob { display: none; }
 .br-desk { display: inline; }
+.nowrap { white-space: nowrap; }
 .home__actions {
   display: flex;
   flex-wrap: wrap;
@@ -1214,6 +1215,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
   .extras__grid--2x2 { grid-template-columns: 1fr; }
   .extra { padding: 18px; border-right: 0; border-bottom: 1px solid rgba(183, 199, 206, 0.22); }
   .extra:last-child { border-bottom: 0; }
+  .extra__title { font-size: clamp(16px, 5vw, 22px); }
 
   .next-stack { margin-top: 14vh; }
   .row__t { min-width: 0; }
