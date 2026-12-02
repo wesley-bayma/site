@@ -555,6 +555,27 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
   font-feature-settings: "case" 1;
 }
 .extra p { font-weight: 300; font-size: clamp(15px, 1.3vw, 19px); line-height: 1.44; color: var(--mist); }
+.extra__cred {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 10px;
+  padding-bottom: 3px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-feature-settings: "case" 1;
+  color: var(--paper);
+  border-bottom: 1px solid rgba(183, 199, 206, 0.45);
+  transition: border-color .25s, color .25s;
+}
+.extra__cred .ico { width: 0.85em; height: 0.85em; margin-left: 0; transform: rotate(-45deg); }
+.extra__cred:hover { color: var(--mist); border-bottom-color: var(--paper); }
+.extra__cred:hover .ico { transform: translate(2px, -2px) rotate(-45deg); }
 
 .rows { border-top: var(--rule) solid currentColor; }
 .row { border-bottom: var(--rule) solid currentColor; }
