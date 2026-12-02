@@ -4,8 +4,9 @@
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const trackWhatsApp = (url, text) => {
-    if (typeof window.gtag !== 'function') return;
-    window.gtag('event', 'clique_whatsapp', {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'clique_whatsapp',
       page_path: location.pathname,
       link_text: (text || '').replace(/\(abre em nova aba\)/gi, '').replace(/\s+/g, ' ').trim(),
       link_url: url || '',
