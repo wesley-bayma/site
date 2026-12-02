@@ -616,7 +616,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
 @media (min-width: 1160px) {
   .row__who { white-space: nowrap; }
 }
-.row__stack { display: grid; gap: 10px; }
+.row__stack { display: grid; gap: 14px; }
 .row__lead { font-weight: 700; color: var(--navy); }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li { padding: 7px 12px 6px; border: var(--rule) solid currentColor; font-weight: 700; font-size: var(--small); letter-spacing: 0.02em; text-transform: uppercase; font-feature-settings: "case" 1; }
@@ -675,6 +675,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
 .hyp__item .lab { color: var(--slate); }
 .hyp__item p { font-weight: 300; font-size: clamp(16px, 1.35vw, 20px); line-height: 1.44; }
 .hyp__body { font-weight: 300; font-size: clamp(16px, 1.35vw, 20px); line-height: 1.46; color: rgba(16, 31, 53, 0.9); }
+.hyp__text { display: grid; gap: 12px; }
 
 /* ==========================================================
    CHAMADAS DE PRÓXIMO PASSO
