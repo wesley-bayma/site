@@ -592,7 +592,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
 }
 .row__c > p, .row__stack, .tags { grid-column: 2; max-width: 38em; }
 .row__who { display: inline; }
-@media (min-width: 900px) {
+@media (min-width: 1160px) {
   .row__who { white-space: nowrap; }
 }
 .row__stack { display: grid; gap: 10px; }
