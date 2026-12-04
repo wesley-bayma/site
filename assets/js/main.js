@@ -64,7 +64,7 @@
 
   /* ----------------------------------------------------------
      Celular: botão flutuante "Conversar" e aviso de fim de página
-     (fora da Conversar e da Recebido)
+     (fora da Conversar e da Obrigado)
      ---------------------------------------------------------- */
   const mqMobile = matchMedia('(max-width: 899px)');
   const WA_HREF = 'https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio.';
@@ -753,7 +753,7 @@
     stage.classList.toggle('is-flipped', on);
     front.setAttribute('aria-hidden', String(on));
     back.setAttribute('aria-hidden', String(!on));
-    if (label) label.textContent = on ? 'Ver o anúncio comum' : 'Ver a versão que passa nos filtros';
+    if (label) label.textContent = on ? 'Ver o que ela ignorou' : 'Ver o anúncio que ela chamou';
     // se o topo do cartão estiver fora da tela (celular), sobe até ele para mostrar a virada
     const navh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh')) || 60;
     const top = card.getBoundingClientRect().top;

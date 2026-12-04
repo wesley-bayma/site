@@ -468,7 +468,7 @@
     }
 
     $$('h1, h2').forEach((el) => {
-      if (el.classList.contains('thanks__word')) return;
+      if (el.classList.contains('thanks__word') || el.classList.contains('thanks__title')) return;
       if (el.classList.contains('home__title') || el.getBoundingClientRect().top < innerHeight * 0.92) {
         animateHeading(el);
       } else {
@@ -512,7 +512,7 @@
   });
 
   /* ----------------------------------------------------------
-     1 & 2. Obrigado: carimbo "Recebido." + check desenhado ao copiar
+     1 & 2. Obrigado: carimbo "Pronto." + check desenhado ao copiar
      ---------------------------------------------------------- */
   const stampEl = $('[data-stamp]');
   if (stampEl) {
