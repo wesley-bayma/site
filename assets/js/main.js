@@ -26,13 +26,10 @@
   /* ----------------------------------------------------------
      Frase da faixa na home (rotaciona sem repetir em visitas seguidas)
      ---------------------------------------------------------- */
-  const HOME_PHRASES = [
-    'Negócio bom merece ser escolhido.',
-    'Ninguém escolhe o que não entendeu.',
-    'A conversa é curta. O que ela muda, não.',
-  ];
+  // as frases vêm do data-phrases da faixa (as mesmas que passam com animação)
   const metaSig = $('.home__meta-sig');
-  if (metaSig) {
+  const HOME_PHRASES = ((metaSig && metaSig.parentElement.dataset.phrases) || '').split('|').map((t) => t.trim()).filter(Boolean);
+  if (metaSig && HOME_PHRASES.length) {
     const PHRASE_KEY = 'wb-home-phrase';
     const last = local.get(PHRASE_KEY);
     const pool = HOME_PHRASES.filter((p) => p !== last);
@@ -680,7 +677,7 @@
       `Quem cuida do marketing hoje: ${p.marketing}`,
     ];
     if (p.incomodo && p.incomodo.trim()) {
-      lines.push(`O que mais incomoda no marketing do negócio: ${p.incomodo.trim()}`);
+      lines.push(`Última vez que um cliente chegou e não fechou: ${p.incomodo.trim()}`);
     }
     return lines.join('\n');
   }
@@ -757,6 +754,13 @@
     front.setAttribute('aria-hidden', String(on));
     back.setAttribute('aria-hidden', String(!on));
     if (label) label.textContent = on ? 'Ver o anúncio comum' : 'Ver a versão que passa nos filtros';
+    // se o topo do cartão estiver fora da tela (celular), sobe até ele para mostrar a virada
+    const navh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh')) || 60;
+    const top = card.getBoundingClientRect().top;
+    if (top < navh + 8) {
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      scrollTo({ top: scrollY + top - navh - 16, behavior: reduce ? 'auto' : 'smooth' });
+    }
   });
   stage.querySelectorAll('[data-note]').forEach((li) => {
     const parts = stage.querySelectorAll('.v2-ad--front [data-pin="' + li.dataset.note + '"]');
@@ -764,4 +768,17 @@
     li.addEventListener('mouseenter', () => lit(true));
     li.addEventListener('mouseleave', () => lit(false));
   });
+})();
+
+/* Manifesto: liga marca-texto, sublinhado e carimbo quando a frase chega ao meio da tela */
+(() => {
+  const marks = document.querySelectorAll('.v2-manifesto .mk, .v2-manifesto .squig, .v2-manifesto .gd');
+  if (!marks.length) return;
+  if (!('IntersectionObserver' in window)) { marks.forEach((m) => m.classList.add('is-on')); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (en.isIntersecting) { en.target.classList.add('is-on'); io.unobserve(en.target); }
+    });
+  }, { rootMargin: '0px 0px -30% 0px', threshold: 0.6 });
+  marks.forEach((m) => io.observe(m));
 })();

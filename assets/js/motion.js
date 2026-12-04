@@ -181,7 +181,7 @@
   });
 
   /* ----------------------------------------------------------
-     4. Faixa corrida na home (.home__meta) — 1 frase sorteada em loop
+     4. Faixa corrida na home (.home__meta): frases em loop
      ---------------------------------------------------------- */
   const metaEl = $('.home__meta');
   if (metaEl) {
@@ -191,7 +191,9 @@
     const sepFor = (i) => (thumbs.length
       ? `<img class="marquee__thumb" src="${thumbs[i % thumbs.length]}" alt="" aria-hidden="true" width="120" height="90" decoding="async" loading="lazy">`
       : '<span class="marquee__sep" aria-hidden="true">·</span>');
-    const phraseGroup = [0, 1, 2, 3].map((i) => `${raw}${sepFor(i)}`).join('');
+    // data-phrases: várias frases separadas por "|", uma em cada trecho da faixa
+    const phrases = (metaEl.dataset.phrases || '').split('|').map((t) => t.trim()).filter(Boolean);
+    const phraseGroup = [0, 1, 2, 3].map((i) => `${phrases.length ? phrases[i % phrases.length] : raw}${sepFor(i)}`).join('');
     const groupMarkup = (ariaHidden) => {
       const hiddenAttr = ariaHidden ? ' aria-hidden="true"' : '';
       return `<div class="marquee__group"${hiddenAttr}><span class="marquee__item">${phraseGroup}</span></div>`;
@@ -320,7 +322,7 @@
     };
 
     $$('.home__meta').forEach((el) => addRuleDraw(el, 'top', { immediate: true, delay: 0.3 }));
-    $$('.about__col, .rows, .filters__tabs, .hyp-grid, .works__list').forEach((el) => addRuleDraw(el, 'top'));
+    $$('.about__col, .rows, .method, .hyp-grid, .works__list').forEach((el) => addRuleDraw(el, 'top'));
     $$('.extras__head, .filters__tabs, .hyp-grid, .row, .work').forEach((el) => addRuleDraw(el, 'bottom'));
 
     // Celular: hipóteses empilham com a rolagem (cartas presas com sticky no CSS)
@@ -329,7 +331,8 @@
       const next = hyps[i + 1];
       if (!next) return;
       const stickTop = parseFloat(getComputedStyle(next).top) || 80;
-      gsap.to(card, {
+      // começa do brilho normal: sem o fromTo, o GSAP lê "none" como brilho 0 e a carta fica preta
+      gsap.fromTo(card, { scale: 1, filter: 'brightness(1)' }, {
         scale: 0.94,
         filter: 'brightness(0.96)',
         ease: 'none',
@@ -478,7 +481,7 @@
       }
     });
 
-    $$('.statement p, .next-lead').forEach((el) => {
+    $$('.statement p:not(.v2-manifesto__sign), .next-lead').forEach((el) => {
       const split = SplitText.create(el, {
         type: 'words',
         deepSlice: true,

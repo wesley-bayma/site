@@ -2540,3 +2540,74 @@ img.v2-ad__art { object-fit: cover; }
   .next-stack .next > span:not(.sr-only) { margin-left: 14px; margin-right: 14px; }
   .next-stack .next > .ico { width: 48px; padding: 0 16px; }
 }
+
+/* ==========================================================
+   MANIFESTO: marca-texto e sublinhado de "erro"
+   (as marcas entram quando a frase chega ao meio da tela)
+   ========================================================== */
+.v2-manifesto .mk {
+  padding: 0 0.12em; margin: 0 -0.12em;
+  background: linear-gradient(var(--gold), var(--gold)) no-repeat 0 55% / 0% 92%;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  transition: background-size .8s var(--ease), color .35s ease .25s;
+}
+.v2-manifesto .mk.is-on { background-size: 100% 92%; color: var(--black); }
+/* sublinhado ondulado, como corretor apontando erro: o clichê está errado */
+.v2-manifesto .squig {
+  padding-bottom: 0.12em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3 Q4 0 8 3 T16 3' fill='none' stroke='%23fdd948' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x 0 100% / 0.42em auto;
+  -webkit-mask: linear-gradient(#000, #000) no-repeat 0 0 / 0% 100%, linear-gradient(#000, #000) no-repeat 0 0 / 100% 82%;
+          mask: linear-gradient(#000, #000) no-repeat 0 0 / 0% 100%, linear-gradient(#000, #000) no-repeat 0 0 / 100% 82%;
+  transition: -webkit-mask-size .9s var(--ease), mask-size .9s var(--ease);
+}
+.v2-manifesto .squig.is-on {
+  -webkit-mask-size: 100% 100%, 100% 82%;
+          mask-size: 100% 100%, 100% 82%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-manifesto .mk, .v2-manifesto .squig { transition: none; }
+}
+/* frase final: discreta, na cor do texto, só com o marca-texto */
+.page-home-v2 .v2-manifesto p.v2-manifesto__sign { color: var(--mist); }
+/* celular: o controle de virar fica logo abaixo do cartão, antes das notas */
+@media (max-width: 899px) {
+  .v2-dissect__stage { display: flex; flex-direction: column; }
+  .v2-dissect__side { display: contents; }
+  .v2-adcard { order: 1; }
+  .v2-flip { order: 2; align-self: flex-start; margin-top: 4px; }
+  .v2-notes { order: 3; margin-top: 12px; }
+}
+/* ==========================================================
+   O MÉTODO · três filtros lado a lado, sem abas nem caixas
+   ========================================================== */
+.method { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid rgba(243, 240, 232, 0.28); }
+.method__item { display: flex; flex-direction: column; padding: 28px 32px 8px 0; }
+.method__item + .method__item { padding-left: 32px; border-left: 1px solid rgba(243, 240, 232, 0.28); }
+.method__num { font-family: var(--mono); font-size: 13px; letter-spacing: .08em; color: var(--gold); }
+.method__name { margin: 10px 0 0; font-family: var(--serif); font-stretch: 62%; font-weight: 600; text-transform: uppercase; font-size: clamp(40px, 4.4vw, 72px); line-height: .9; color: var(--mist); }
+.method__ask { margin: 18px 0 0; font-size: clamp(18px, 1.5vw, 22px); font-weight: 600; line-height: 1.3; color: var(--mist); max-width: 20em; }
+.method__old { margin: 22px 0 0; font-weight: 400; color: var(--fumo); opacity: .75; line-height: 1.45; text-decoration: line-through; text-decoration-color: rgba(201, 195, 182, 0.6); }
+.method__new { position: relative; margin: 8px 0 0; padding-left: 1.1em; font-weight: 400; color: var(--mist); line-height: 1.45; }
+.method__new::before { content: ""; position: absolute; left: 0; top: .5em; width: .5em; height: .5em; background: var(--gold); }
+.method__old { padding-left: 1.1em; }
+@media (max-width: 899px) {
+  .method { grid-template-columns: 1fr; }
+  .method__item, .method__item + .method__item { padding: 24px 0; border-left: 0; }
+  .method__item + .method__item { border-top: 1px solid rgba(243, 240, 232, 0.28); }
+  .method__name { font-size: clamp(36px, 11vw, 48px); }
+}
+/* a pergunta central do manifesto ganha a cor de destaque ao chegar na tela */
+.v2-manifesto .gd { transition: color .9s ease; }
+.v2-manifesto .gd.is-on { color: var(--gold); }
+.no-js .v2-manifesto .gd, html:not(.js) .v2-manifesto .gd { color: var(--gold); }
+@media (prefers-reduced-motion: reduce) { .v2-manifesto .gd { transition: none; } }
+/* "Acompanhamento" cabe ao lado do (02/02) mesmo em 320px */
+@media (max-width: 400px) {
+  .about__list .row__head { font-size: min(var(--row), 8.8vw); gap: 12px; }
+  .works__list .work__t { font-size: min(40px, 10.2vw); }
+}
+/* "À parte" no lugar do número do card de IA, no mesmo estilo dos rótulos */
+.extra__idx { text-transform: uppercase; letter-spacing: 0.06em; }
+/* certificado do Google Ads, agora no fundo claro, embaixo de "O que eu faço" */
+.about__col .extra__cred { margin-top: 18px; color: var(--black); border-bottom-color: var(--teal); }
+.about__col .extra__cred:hover { color: var(--teal); border-bottom-color: var(--black); }
