@@ -737,39 +737,6 @@
   });
 })();
 
-/* HOME: anúncio de exemplo que vira */
-(() => {
-  const stage = document.querySelector('.v2-dissect');
-  if (!stage) return;
-  const card = stage.querySelector('.v2-adcard');
-  const btn = stage.querySelector('[data-flip]');
-  const label = btn && btn.querySelector('.v2-flip__label');
-  const front = stage.querySelector('.v2-ad--front');
-  const back = stage.querySelector('.v2-ad--back');
-  if (btn) btn.addEventListener('click', () => {
-    const on = btn.getAttribute('aria-pressed') !== 'true';
-    btn.setAttribute('aria-pressed', String(on));
-    card.classList.toggle('is-flipped', on);
-    stage.classList.toggle('is-flipped', on);
-    front.setAttribute('aria-hidden', String(on));
-    back.setAttribute('aria-hidden', String(!on));
-    if (label) label.textContent = on ? 'Ver o que ela ignorou' : 'Ver o anúncio que ela chamou';
-    // se o topo do cartão estiver fora da tela (celular), sobe até ele para mostrar a virada
-    const navh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh')) || 60;
-    const top = card.getBoundingClientRect().top;
-    if (top < navh + 8) {
-      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      scrollTo({ top: scrollY + top - navh - 16, behavior: reduce ? 'auto' : 'smooth' });
-    }
-  });
-  stage.querySelectorAll('[data-note]').forEach((li) => {
-    const parts = stage.querySelectorAll('.v2-ad--front [data-pin="' + li.dataset.note + '"]');
-    const lit = (v) => parts.forEach((p) => p.classList.toggle('is-lit', v));
-    li.addEventListener('mouseenter', () => lit(true));
-    li.addEventListener('mouseleave', () => lit(false));
-  });
-})();
-
 /* Manifesto: liga marca-texto, sublinhado e carimbo quando a frase chega ao meio da tela */
 (() => {
   const marks = document.querySelectorAll('.v2-manifesto .mk, .v2-manifesto .squig, .v2-manifesto .gd');
