@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Conversar · Wesley Bayma</title>
-  <meta name="description" content="Me conta o seu negócio. Eu encontro a história que faz o cliente chamar e respondo no seu WhatsApp em minutos.">
+  <meta name="description" content="Me conta o seu negócio. Eu mostro onde o cliente desiste e respondo no seu WhatsApp no mesmo dia.">
   <link rel="canonical" href="https://bayma.digital/conversar">
   <meta property="og:title" content="Conversar · Wesley Bayma">
-  <meta property="og:description" content="Me conta o seu negócio. Eu encontro a história que faz o cliente chamar e respondo no seu WhatsApp em minutos.">
+  <meta property="og:description" content="Me conta o seu negócio. Eu mostro onde o cliente desiste e respondo no seu WhatsApp no mesmo dia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bayma.digital/conversar">
   <meta property="og:locale" content="pt_BR">
@@ -17,14 +17,14 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Conversar · Wesley Bayma">
-  <meta name="twitter:description" content="Me conta o seu negócio. Eu encontro a história que faz o cliente chamar e respondo no seu WhatsApp em minutos.">
+  <meta name="twitter:description" content="Me conta o seu negócio. Eu mostro onde o cliente desiste e respondo no seu WhatsApp no mesmo dia.">
   <meta name="twitter:image" content="https://bayma.digital/assets/img/og-image.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="theme-color" content="#101F35">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400..800&family=Inter+Tight:ital,wght@0,400..700;1,400..600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=1796342200">
+  <link rel="stylesheet" href="assets/css/style.css?v=1796342800">
   <script>document.documentElement.classList.add('js');</script>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -65,18 +65,18 @@
       <h1 class="contact__title" data-reveal>
         <span class="cl">Me conta</span>
         <span class="cl">o seu negócio.</span>
-        <span class="cl">Eu encontro</span>
-        <span class="cl">a história.</span>
+        <span class="cl">Eu mostro onde</span>
+        <span class="cl">o cliente <em>desiste</em>.</span>
       </h1>
       <div class="contact__info" data-reveal>
         <div class="contact__lead">
-          <p>9 perguntas, uns 2 minutos.<br>Eu respondo no seu WhatsApp em minutos.</p>
+          <p>10 perguntas, uns 2 minutos.<br>Eu respondo no seu WhatsApp no mesmo dia.</p>
         </div>
       </div>
     </div>
 
     <form class="form" id="form-conversar" method="post" novalidate aria-label="Formulário de contato">
-      <p class="form__top lab">Resposta em minutos</p>
+      <p class="form__top lab">Resposta no mesmo dia</p>
 
       <div class="form__prog">
         <div class="form__prog-row">
@@ -85,7 +85,7 @@
             <button type="button" class="step-btn" data-step-jump="2">02 · Contato</button>
             <button type="button" class="step-btn" data-step-jump="3">03 · Momento</button>
           </div>
-          <p class="form__prog-meta"><span data-progress-count>00</span> / 09 preenchidos</p>
+          <p class="form__prog-meta"><span data-progress-count>00</span> / 10 preenchidos</p>
         </div>
         <div class="form__bar" aria-hidden="true"><span class="form__bar-fill"></span></div>
       </div>
@@ -100,6 +100,7 @@
         <fieldset class="field field--opts" data-field="area" role="radiogroup" aria-required="true" aria-describedby="e-area">
           <legend>02 · Qual é a sua área?</legend>
           <div class="opts">
+            <label class="opt"><input type="radio" name="area" value="Móveis, decoração ou iluminação"><span class="opt__box" aria-hidden="true"></span><span>Móveis, decoração ou iluminação</span></label>
             <label class="opt"><input type="radio" name="area" value="Comércio"><span class="opt__box" aria-hidden="true"></span><span>Comércio</span></label>
             <label class="opt"><input type="radio" name="area" value="Serviços"><span class="opt__box" aria-hidden="true"></span><span>Serviços</span></label>
             <label class="opt"><input type="radio" name="area" value="Alimentação"><span class="opt__box" aria-hidden="true"></span><span>Alimentação</span></label>
@@ -168,8 +169,19 @@
           <p class="err" id="e-marketing" hidden></p>
         </fieldset>
 
+        <fieldset class="field field--opts" data-field="resposta" role="radiogroup" aria-required="true" aria-describedby="e-resposta">
+          <legend>09 · Quanto tempo vocês levam para responder um cliente no WhatsApp?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="resposta" value="Na hora"><span class="opt__box" aria-hidden="true"></span><span>Na hora</span></label>
+            <label class="opt"><input type="radio" name="resposta" value="Em até 1 hora"><span class="opt__box" aria-hidden="true"></span><span>Em até 1 hora</span></label>
+            <label class="opt"><input type="radio" name="resposta" value="No mesmo dia"><span class="opt__box" aria-hidden="true"></span><span>No mesmo dia</span></label>
+            <label class="opt"><input type="radio" name="resposta" value="No dia seguinte ou mais"><span class="opt__box" aria-hidden="true"></span><span>No dia seguinte ou mais</span></label>
+          </div>
+          <p class="err" id="e-resposta" hidden></p>
+        </fieldset>
+
         <div class="field" data-field="incomodo">
-          <label for="f-inc">09 · Qual foi a última vez que um cliente chegou e não fechou? O que aconteceu? <span class="field__opt">(opcional)</span></label>
+          <label for="f-inc">10 · Qual foi a última vez que um cliente chegou e não fechou? O que aconteceu? <span class="field__opt">(opcional)</span></label>
           <textarea id="f-inc" name="incomodo" rows="2" aria-describedby="e-incomodo" placeholder="[Ex.: pediu orçamento e sumiu]"></textarea>
           <p class="err" id="e-incomodo" hidden></p>
         </div>
@@ -194,6 +206,7 @@
     <div class="foot__left">
       <div class="foot__meta">
         <p>Negócio bom merece ser escolhido.</p>
+        <p class="lab"><a href="quanto-custa.html" class="foot__calc">Calculadora</a></p>
       </div>
       <nav class="foot__links" aria-label="Contato">
         <a href="https://instagram.com/wesley.bayma" target="_blank" rel="noopener"><span class="roll"><span>Instagram</span></span><span class="sr-only"> (abre em nova aba)</span></a>
@@ -211,7 +224,7 @@
   <script src="assets/js/vendor/gsap.min.js" defer fetchpriority="low"></script>
   <script src="assets/js/vendor/ScrollTrigger.min.js" defer fetchpriority="low"></script>
   <script src="assets/js/vendor/SplitText.min.js" defer fetchpriority="low"></script>
-  <script src="assets/js/main.js?v=1796342200" defer></script>
+  <script src="assets/js/main.js?v=1796342500" defer></script>
   <script src="assets/js/motion.js?v=1796342200" defer fetchpriority="low"></script>
 </body>
 </html>

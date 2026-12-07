@@ -930,7 +930,7 @@ a:hover .roll > span, a:focus-visible .roll > span { transform: translateY(-2.1e
   border-bottom: var(--rule) solid rgba(17, 40, 90, 0.25);
 }
 .work::before {
-  content: "0" counter(etapa);
+  content: counter(etapa, decimal-leading-zero);
   position: absolute;
   left: -44px;
   top: 0.65em;
@@ -2523,3 +2523,113 @@ h1 em, h2 em, .statement p em { font-weight: 600; }
   .v2-dissect .v2-filters { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--m); }
   .v2-dissect .v2-filters__line { grid-column: 1 / -1; }
 }
+
+/* ==========================================================
+   QUANTO CUSTA · calculadora para lojas de planejados
+   (mesmos componentes: etiqueta, título com em, campos da
+   Conversar dentro da faixa escura, botão do fim das páginas)
+   ========================================================== */
+.calc { padding: 0 var(--m); }
+.calc__head { padding: clamp(48px, 10vh, 120px) 0 clamp(40px, 7vh, 80px); }
+.calc__head > .lab { color: var(--teal); }
+.calc h1, .calc h2 {
+  margin-top: 14px; max-width: 14em;
+  font-size: clamp(40px, 5.6vw, 96px); line-height: 0.95;
+  text-transform: uppercase; font-feature-settings: "case" 1; text-wrap: balance;
+}
+.calc h2 { font-size: clamp(36px, 4.6vw, 80px); }
+.calc__intro { margin-top: clamp(20px, 3vh, 32px); max-width: 34em; font-weight: 500; font-size: clamp(18px, 1.5vw, 24px); line-height: 1.4; letter-spacing: -0.02em; }
+
+.calc__band { padding-top: clamp(48px, 8vh, 88px); padding-bottom: clamp(56px, 9vh, 96px); }
+.calc__step { margin-bottom: clamp(20px, 3vh, 32px); color: var(--gold); }
+.calc__grid { display: grid; grid-template-columns: 1fr; column-gap: clamp(32px, 5vw, 96px); }
+@media (min-width: 900px) { .calc__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; } }
+.calc .field input:not([type="range"]) { font-variant-numeric: tabular-nums; }
+.calc .err { position: static; margin: 0 0 12px; color: var(--gold); text-wrap: pretty; }
+.calc .field.is-invalid { border-bottom-color: var(--gold); }
+
+/* controle deslizante: trilho fino em papel, marcador amarelo */
+.calc__range { border-bottom: 0; }
+.calc__range-row { display: flex; align-items: center; gap: 20px; padding: 18px 0 4px; }
+.calc__range input[type="range"] {
+  -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 44px; margin: 0;
+  background: transparent; cursor: pointer;
+}
+.calc__range input[type="range"]::-webkit-slider-runnable-track { height: 2px; background: rgba(243, 240, 232, 0.4); }
+.calc__range input[type="range"]::-moz-range-track { height: 2px; background: rgba(243, 240, 232, 0.4); }
+.calc__range input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -13px; border: 0; border-radius: 0; background: var(--gold); }
+.calc__range input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 0; background: var(--gold); }
+.calc__range input[type="range"]:focus-visible { outline: 2px solid var(--mist); outline-offset: 4px; }
+.calc__range-out { flex: none; font-family: var(--mono); font-weight: 500; font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold); min-width: 9.5em; text-align: right; }
+
+.calc__wait { margin-top: clamp(24px, 4vh, 40px); color: var(--fumo); }
+.calc__results { margin-top: clamp(32px, 5vh, 56px); }
+.calc__cards { display: grid; grid-template-columns: 1fr; gap: 0 clamp(32px, 5vw, 96px); }
+@media (min-width: 900px) { .calc__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.calc__card { display: grid; gap: 10px; align-content: start; padding: 18px 0 clamp(24px, 4vh, 40px); border-top: 1px solid rgba(243, 240, 232, 0.28); }
+.calc__card .lab { color: var(--fumo); }
+.calc__card p { font-family: var(--f); font-weight: 500; font-size: clamp(24px, 2.4vw, 40px); line-height: 1.15; letter-spacing: -0.02em; color: var(--mist); text-wrap: pretty; }
+.calc__card em { font-family: var(--serif); font-stretch: 62%; font-weight: 600; letter-spacing: -0.01em; color: var(--gold); }
+.calc__card--main { margin-top: clamp(8px, 2vh, 24px); padding: clamp(24px, 4vh, 40px) clamp(20px, 3vw, 40px); border: 1px solid var(--gold); }
+.calc__card--main p:not(.calc__sub) { font-size: clamp(28px, 3.4vw, 60px); line-height: 1.08; }
+.calc__card--main em { font-size: 1.12em; }
+.calc__card .calc__sub { font-weight: 400; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.4; color: var(--fumo); }
+.calc__note { margin-top: 18px; max-width: 40em; font-weight: 400; font-size: clamp(14px, 1.1vw, 16px); line-height: 1.45; color: var(--fumo); }
+
+.calc__end { padding-top: clamp(72px, 12vh, 140px); }
+.calc__next { margin-top: clamp(28px, 5vh, 48px); }
+@media (min-width: 900px) { .calc__next, .calc__next:has(.next + .next) { align-items: flex-start; text-align: left; } .calc__next > .next { align-self: flex-start; } }
+
+/* link discreto no rodapé */
+.foot__calc { border-bottom: 1px solid rgba(243, 240, 232, 0.35); transition: color .25s, border-color .25s; }
+.foot__calc:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+@media (max-width: 899px) {
+  .calc__head { padding: 40px 0 32px; }
+  .calc h1 { font-size: calc((100vw - 2 * var(--m)) / 6.2); }
+  .calc h2 { font-size: calc((100vw - 2 * var(--m)) / 7.4); }
+  .calc__range-row { flex-wrap: wrap; gap: 4px 16px; }
+  .calc__range-out { min-width: 0; text-align: left; order: -1; flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .foot__calc { transition: none; }
+}
+
+/* regra de exclusividade: linha curta em texto de apoio, sem destaque */
+.excl-line { margin: clamp(28px, 5vh, 48px) auto 0; max-width: 34em; text-align: center; font-weight: 400; font-size: clamp(15px, 1.15vw, 18px); line-height: 1.44; letter-spacing: -0.01em; text-wrap: balance; color: var(--slate); }
+.excl-line--start { margin: clamp(16px, 2.5vh, 24px) 0 0; text-align: left; }
+
+/* HOME · a Noma: mesma seção dos três filtros, texto em parágrafos curtos */
+.page-home-v2 .v2-dissect:has(+ .v2-noma) { padding-bottom: 0; }
+.v2-noma { padding-top: clamp(72px, 12vh, 140px); }
+.v2-noma__text { display: grid; gap: 12px; margin-top: clamp(24px, 4vh, 40px); max-width: 34em; }
+.v2-noma__text .v2-filters__line { margin-top: 0; }
+.next-stack.v2-noma__cta { margin-top: clamp(28px, 5vh, 48px); align-items: flex-start; text-align: left; }
+.next-stack.v2-noma__cta > .next { align-self: flex-start; }
+@media (min-width: 900px) {
+  .v2-noma__text, .v2-noma__cta { grid-column: 1 / 9; }
+}
+
+/* PROCESSO · Auditoria opcional entre as etapas: sem número, um degrau menor */
+.page-processo .work--opt { counter-increment: none; }
+.page-processo .work--opt::before { content: "+"; }
+.page-processo .works__list .work--opt .work__head { font-size: clamp(26px, 3vw, 52px); }
+.page-processo .work--opt .work__t { color: var(--slate); }
+.page-processo .work--opt .work__head:hover .work__t, .page-processo .work--opt.open .work__t { color: var(--teal); }
+
+/* PROCESSO · título mais longo: mesma fonte, tamanho que cabe */
+.page-processo .works__title { font-size: clamp(52px, 6.6vw, 124px); max-width: 9em; text-wrap: balance; }
+@media (max-width: 899px) { .page-processo .works__title { font-size: calc((100vw - 2 * var(--m)) / 6.4); } }
+
+/* CONVERSAR · destaque do título em amarelo, como nas faixas escuras */
+.page-conversar .contact__title em { color: var(--gold); }
+.nowrap { white-space: nowrap; }
+/* OBRIGADO · celular estreito (320px): o botão quebra a linha em vez de empurrar a página */
+@media (max-width: 899px) { .thanks__row { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 360px) { .thanks__cta > span:not(.sr-only) { white-space: normal; padding-top: 10px; padding-bottom: 10px; line-height: 1.2; } }
+/* botão secundário que leva para a Conversar: mantém o contorno (a regra antiga de
+   .next[href*="conversar"] pintava de azul) */
+.next.next--sec[href*="conversar"] { background: transparent; color: var(--black); border: 1px solid var(--black); padding: 0; }
+.next.next--sec[href*="conversar"] > .ico { background: transparent; color: var(--black); border-left: 1px solid var(--black); }
+.next.next--sec[href*="conversar"]:hover { background: var(--black); color: var(--mist); padding: 0; }
+.next.next--sec[href*="conversar"]:hover > .ico { color: var(--gold); border-left-color: rgba(243, 240, 232, 0.25); }

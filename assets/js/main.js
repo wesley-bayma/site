@@ -675,6 +675,7 @@
       `E-mail: ${p.email}`,
       `Hoje o negócio anuncia: ${p.anuncia}`,
       `Quem cuida do marketing hoje: ${p.marketing}`,
+      `Tempo para responder um cliente no WhatsApp: ${p.resposta}`,
     ];
     if (p.incomodo && p.incomodo.trim()) {
       lines.push(`Última vez que um cliente chegou e não fechou: ${p.incomodo.trim()}`);

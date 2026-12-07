@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quanto custa o cliente que desiste · Calculadora para lojas de planejados</title>
+  <meta name="description" content="Coloque os números do seu mês e veja quanto a sua loja de planejados deixa de vender com quem desiste antes do orçamento.">
+  <link rel="canonical" href="https://bayma.digital/quanto-custa">
+  <meta property="og:title" content="Quanto custa o cliente que desiste · Calculadora para lojas de planejados">
+  <meta property="og:description" content="Coloque os números do seu mês e veja quanto a sua loja de planejados deixa de vender com quem desiste antes do orçamento.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bayma.digital/quanto-custa">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Wesley Bayma">
+  <meta property="og:image" content="https://bayma.digital/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quanto custa o cliente que desiste · Calculadora para lojas de planejados">
+  <meta name="twitter:description" content="Coloque os números do seu mês e veja quanto a sua loja de planejados deixa de vender com quem desiste antes do orçamento.">
+  <meta name="twitter:image" content="https://bayma.digital/assets/img/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#101F35">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400..800&family=Inter+Tight:ital,wght@0,400..700;1,400..600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=1796342800">
+  <script>document.documentElement.classList.add('js');</script>
+  <!-- Sem Google Tag Manager nesta página: a calculadora não envia, salva nem rastreia nada. -->
+</head>
+<body class="page-calc">
+
+  <header class="nav">
+    <div class="nav__id">
+      <a href="/" class="nav__brand"><span class="roll"><span>Wesley Bayma</span></span></a>
+    </div>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="trabalho.html" class="nav__item"><span class="nav__num">01</span><span class="roll"><span>O trabalho</span></span></a>
+      <a href="processo.html" class="nav__item"><span class="nav__num">02</span><span class="roll"><span>Processo</span></span></a>
+      <a href="conversar.html" class="nav__cta"><span class="roll"><span>Conversar</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+    <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <nav aria-label="Menu">
+      <a href="/">Início</a>
+      <a href="trabalho.html">O trabalho</a>
+      <a href="processo.html">Processo</a>
+      <a href="conversar.html">Conversar</a>
+    </nav>
+  </div>
+
+  <main class="calc">
+    <section class="calc__head" aria-labelledby="calc-title">
+      <p class="lab" data-reveal>Para lojas de planejados</p>
+      <h1 id="calc-title" data-reveal>Quanto custa o cliente que <em>desiste</em>?</h1>
+      <p class="calc__intro" data-reveal>Muita gente chama a sua loja, pede informação e some antes do orçamento. Coloque os números do seu mês e veja quanto isso vale em reais.</p>
+    </section>
+
+    <section class="band--dark calc__band" aria-label="Calculadora">
+      <form class="calc__form" id="calc-form" novalidate>
+        <p class="lab calc__step">Os números do seu mês</p>
+        <div class="calc__grid">
+          <div class="field" data-field="a">
+            <label for="c-a">Quantas pessoas chamam a loja por mês pedindo informação ou orçamento?</label>
+            <input id="c-a" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="next" placeholder="60" aria-describedby="e-a">
+            <p class="err" id="e-a" hidden></p>
+          </div>
+          <div class="field" data-field="b">
+            <label for="c-b">Dessas, quantas recebem um orçamento de verdade?</label>
+            <input id="c-b" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="next" placeholder="25" aria-describedby="e-b">
+            <p class="err" id="e-b" hidden></p>
+          </div>
+          <div class="field" data-field="c">
+            <label for="c-c">Quantos orçamentos viram venda por mês?</label>
+            <input id="c-c" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="next" placeholder="5" aria-describedby="e-c">
+            <p class="err" id="e-c" hidden></p>
+          </div>
+          <div class="field" data-field="d">
+            <label for="c-d">Valor médio de um projeto vendido</label>
+            <input id="c-d" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" placeholder="R$ 25.000" aria-describedby="e-d">
+            <p class="err" id="e-d" hidden></p>
+          </div>
+        </div>
+
+        <div class="field calc__range">
+          <label for="c-r">E se, de cada 10 pessoas que pararam antes do orçamento, mais quantas chegassem até ele?</label>
+          <div class="calc__range-row">
+            <input id="c-r" type="range" min="1" max="5" step="1" value="1" aria-valuetext="1 de cada 10">
+            <output for="c-r" class="calc__range-out" id="c-r-out">1 de cada 10</output>
+          </div>
+        </div>
+      </form>
+
+      <p class="calc__wait lab" id="calc-wait">Preencha os quatro números para ver a conta.</p>
+
+      <div class="calc__results" id="calc-results" aria-live="polite" hidden>
+        <ul class="calc__cards">
+          <li class="calc__card">
+            <span class="lab">Cada pessoa que chama</span>
+            <p>Cada pessoa que chama a sua loja vale <em data-out="porPessoa">R$ 0</em>.</p>
+          </li>
+          <li class="calc__card">
+            <span class="lab">Quem ficou pelo caminho</span>
+            <p>Neste mês, <em data-out="pararam">0 pessoas pararam</em> antes do orçamento e <em data-out="semVenda">0 orçamentos não viraram venda</em>.</p>
+          </li>
+        </ul>
+        <div class="calc__card calc__card--main">
+          <span class="lab">O que está escapando</span>
+          <p>Se só <em data-out="r">1</em> de cada 10 que pararam chegasse ao orçamento, com a mesma taxa de fechamento de hoje, seriam <em data-out="mes">R$ 0</em> a mais por mês. Em um ano, <em data-out="ano">R$ 0</em>.</p>
+          <p class="calc__sub">Isso dá <span data-out="vendas">0 venda</span> a mais por mês.</p>
+        </div>
+        <p class="calc__note">A conta usa só os números que você colocou. Não é promessa, é o tamanho do que está escapando.</p>
+      </div>
+    </section>
+
+    <section class="calc__end" aria-labelledby="calc-end-title">
+      <h2 id="calc-end-title" data-reveal>Quer saber <em>onde</em> essas pessoas estão parando?</h2>
+      <p class="calc__intro" data-reveal>É isso que eu descubro. Me chama e conta o que apareceu na sua conta.</p>
+      <p class="excl-line excl-line--start" data-reveal>Quando eu cuido dos anúncios, atendo uma loja de planejados por cidade.</p>
+      <div class="next-stack calc__next">
+        <a href="https://wa.me/5598991815579?text=Oi%2C%20Wesley.%20Fiz%20a%20conta%20na%20calculadora%20e%20quero%20entender%20onde%20meus%20clientes%20est%C3%A3o%20desistindo." class="next" target="_blank" rel="noopener" data-reveal><span>Falar no WhatsApp</span><span class="sr-only"> (abre em nova aba)</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__left">
+      <div class="foot__meta">
+        <p>Negócio bom merece ser escolhido.</p>
+        <p class="lab"><a href="quanto-custa.html" class="foot__calc" aria-current="page">Calculadora</a></p>
+      </div>
+      <nav class="foot__links" aria-label="Contato">
+        <a href="https://instagram.com/wesley.bayma" target="_blank" rel="noopener"><span class="roll"><span>Instagram</span></span><span class="sr-only"> (abre em nova aba)</span></a>
+        <a href="https://wa.me/5598991815579?text=Ol%C3%A1%2C%20Wesley.%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><span class="roll"><span>WhatsApp</span></span><span class="sr-only"> (abre em nova aba)</span></a>
+        <a href="mailto:contatobayma@gmail.com"><span class="roll"><span>E-mail</span></span></a>
+        <a href="/"><span class="roll"><span>Voltar ao início</span></span></a>
+      </nav>
+    </div>
+    <p class="foot__year" aria-label="Copyright 2026 Wesley Bayma">©2026</p>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+  </svg>
+  <script src="assets/js/vendor/gsap.min.js" defer fetchpriority="low"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer fetchpriority="low"></script>
+  <script src="assets/js/vendor/SplitText.min.js" defer fetchpriority="low"></script>
+  <script src="assets/js/main.js?v=1796342500" defer></script>
+  <script src="assets/js/motion.js?v=1796342200" defer fetchpriority="low"></script>
+  <script src="assets/js/calc.js?v=1796342300" defer></script>
+</body>
+</html>
